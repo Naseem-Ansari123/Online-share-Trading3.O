@@ -1,0 +1,20 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  font-family: Inter, sans-serif;
+}
+
+.card {
+  background: #020617;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+button {
+  background: #22c55e;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}

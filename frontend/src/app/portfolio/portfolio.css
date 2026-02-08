@@ -1,0 +1,40 @@
+.portfolio-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+thead {
+  background: #f1f3f6;
+}
+
+tbody tr:hover {
+  background: #f9fbff;
+}
+
+.empty {
+  text-align: center;
+  font-style: italic;
+  color: #777;
+}

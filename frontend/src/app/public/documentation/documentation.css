@@ -1,0 +1,57 @@
+.doc{
+  background: #0c1729;
+}
+.doc-card {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  border-radius: 16px;
+  color: #ffffff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.doc-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+  color: #00e5ff;
+}
+
+.doc-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.doc-card ul li {
+  background: rgba(255, 255, 255, 0.08);
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.doc-card ul li:hover {
+  transform: translateX(6px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.doc-card ul li span {
+  color: #00ff9c;
+  font-weight: bold;
+}
+
+.note {
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  background: rgba(255, 193, 7, 0.15);
+  border-left: 4px solid #ffc107;
+  border-radius: 6px;
+  font-size: 14px;
+}

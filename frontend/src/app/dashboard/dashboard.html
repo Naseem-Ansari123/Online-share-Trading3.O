@@ -1,0 +1,50 @@
+<div class="dashboard">
+
+  <div class="summary">
+    <div class="card">
+      <h3>Balance</h3>
+      <p>₹ {{ balance | number }}</p>
+    </div>
+    <div class="card">
+      <h3>Total Trades</h3>
+      <p>{{ trades.length }}</p>
+    </div>
+  </div>
+
+  <!-- Buy / Sell Inputs -->
+  <div class="trade-card">
+    <h2>🛒 Paper Trading</h2>
+    <input type="text" placeholder="Stock Symbol" [(ngModel)]="symbol"/>
+    <input type="number" placeholder="Quantity" [(ngModel)]="quantity"/>
+    <input type="number" placeholder="Price" [(ngModel)]="price"/>
+    <div class="buttons">
+      <button (click)="buy()">Buy</button>
+      <button (click)="sellPrompt()">Sell</button>
+    </div>
+  </div>
+
+  <!-- Portfolio -->
+  <div class="portfolio-card">
+    <h2>📦 Portfolio</h2>
+    <table *ngIf="portfolio.length>0">
+      <thead>
+        <tr>
+          <th>Stock</th>
+          <th>Quantity</th>
+          <th>Avg Price</th>
+          <th>P&L</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of portfolio">
+          <td>{{p.symbol}}</td>
+          <td>{{p.quantity}}</td>
+          <td>₹ {{p.avgPrice | number}}</td>
+          <td>₹ {{p.pnl | number}}</td>
+        </tr>
+      </tbody>
+    </table>
+    <p *ngIf="portfolio.length===0">Portfolio empty. Buy some stocks!</p>
+  </div>
+
+</div>

@@ -1,0 +1,24 @@
+<div class="portfolio-container">
+  <h2>📦 Your Portfolio</h2>
+
+  <table *ngIf="portfolio.length > 0">
+    <thead>
+      <tr>
+        <th>Stock</th>
+        <th>Quantity</th>
+        <th>Average Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let stock of portfolio">
+        <td>{{ stock.symbol }}</td>
+        <td>{{ stock.qty }}</td>
+        <td>₹ {{ stock.avgPrice }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p *ngIf="portfolio.length === 0" class="empty">
+    Your portfolio is empty. Buy some stocks to see them here!
+  </p>
+</div>
